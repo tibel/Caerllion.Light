@@ -1,9 +1,9 @@
 using System;
 using System.Threading.Tasks;
 using BenchmarkDotNet.Attributes;
-using Caerllion.Light;
+using Llyr.Light;
 
-namespace Caerllion.Light.Benchmarks;
+namespace Llyr.Light.Benchmarks;
 
 public sealed class BenchmarkMessage
 {

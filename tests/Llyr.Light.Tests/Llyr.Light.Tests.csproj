@@ -13,7 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\Caerllion.Light\Caerllion.Light.csproj" />
+    <ProjectReference Include="..\..\src\Llyr.Light\Llyr.Light.csproj" />
   </ItemGroup>
 
 </Project>

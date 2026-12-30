@@ -1,4 +1,4 @@
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 /// <summary>Represents the absence of a request reply value.</summary>
 public readonly struct Unit

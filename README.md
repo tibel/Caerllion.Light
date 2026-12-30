@@ -1,6 +1,6 @@
-# Caerllion.Light
+# Llyr.Light
 
-Caerllion.Light is a small, dependency-free, in-process message bus for .NET 10.
+Llyr.Light is a small, dependency-free, in-process message bus for .NET 10.
 It combines pub-sub, typed RPC, generic handlers, actors, and async countdown
 synchronization without imposing an application framework or lifecycle.
 

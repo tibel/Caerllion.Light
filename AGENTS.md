@@ -2,16 +2,16 @@
 
 ## Scope
 
-This repository contains the Caerllion.Light .NET library and its TUnit tests.
+This repository contains the Llyr.Light .NET library and its TUnit tests.
 Keep changes small and preserve the in-process, dependency-light architecture.
 
 ## Build
 
 - Target framework: `net10.0`
 - SDK convention: use the repository `global.json`
-- Build: `dotnet build .\Caerllion.Light.slnx --nologo`
-- Test: `dotnet test .\tests\Caerllion.Light.Tests\Caerllion.Light.Tests.csproj --nologo`
-- Package: `dotnet pack .\src\Caerllion.Light\Caerllion.Light.csproj --configuration Release --nologo`
+- Build: `dotnet build .\Llyr.Light.slnx --nologo`
+- Test: `dotnet test .\tests\Llyr.Light.Tests\Llyr.Light.Tests.csproj --nologo`
+- Package: `dotnet pack .\src\Llyr.Light\Llyr.Light.csproj --configuration Release --nologo`
 
 ## Code conventions
 

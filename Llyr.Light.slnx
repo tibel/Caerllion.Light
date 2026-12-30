@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Llyr.Light/Llyr.Light.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Llyr.Light.Tests/Llyr.Light.Tests.csproj" />
+  </Folder>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/Llyr.Light.Benchmarks/Llyr.Light.Benchmarks.csproj" />
+  </Folder>
+</Solution>

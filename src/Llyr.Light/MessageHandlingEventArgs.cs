@@ -1,6 +1,6 @@
 using System;
 
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 /// <summary>Contains message and exception details for hub events.</summary>
 public sealed class MessageHandlingEventArgs : EventArgs

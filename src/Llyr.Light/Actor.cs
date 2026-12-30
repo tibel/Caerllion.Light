@@ -3,7 +3,7 @@ using System.Threading;
 using System.Threading.Channels;
 using System.Threading.Tasks;
 
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 /// <summary>
 /// Processes objects in FIFO order through an independent task-serialized channel.

@@ -2,13 +2,15 @@
   <PropertyGroup>
     <IsAotCompatible>true</IsAotCompatible>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <PackageId>Caerllion.Light</PackageId>
+    <PackageId>Llyr.Light</PackageId>
+    <AssemblyName>Llyr.Light</AssemblyName>
+    <RootNamespace>Llyr.Light</RootNamespace>
     <Authors>Thomas Ibel</Authors>
     <Description>A lightweight in-process message bus for .NET.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/tibel/Caerllion.Light</RepositoryUrl>
+    <RepositoryUrl>https://github.com/tibel/Llyr.Light</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageProjectUrl>https://github.com/tibel/Caerllion.Light</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/tibel/Llyr.Light</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageTags>message-bus;pub-sub;rpc;actor;in-process</PackageTags>
     <VersionPrefix>0.1.0</VersionPrefix>

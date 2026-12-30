@@ -1,4 +1,4 @@
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 internal sealed class RemoveHandlerMessage
 {

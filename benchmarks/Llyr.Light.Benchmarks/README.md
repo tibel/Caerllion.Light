@@ -8,7 +8,7 @@ per message; actor and RPC workloads report their own per-message costs.
 Run a quick smoke/estimate with:
 
 ```powershell
-dotnet run --configuration Release --project .\benchmarks\Caerllion.Light.Benchmarks -- --filter "*" --job short
+dotnet run --configuration Release --project .\benchmarks\Llyr.Light.Benchmarks -- --filter "*" --job short
 ```
 
 For comparison-quality measurements, omit `--job short` and run on an otherwise idle machine. Results

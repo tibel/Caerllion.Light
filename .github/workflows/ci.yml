@@ -18,16 +18,16 @@ jobs:
           dotnet-version: '11.0.x'
 
       - name: Restore
-        run: dotnet restore Caerllion.Light.slnx
+        run: dotnet restore Llyr.Light.slnx
 
       - name: Build
-        run: dotnet build Caerllion.Light.slnx --configuration Release --no-restore --nologo
+        run: dotnet build Llyr.Light.slnx --configuration Release --no-restore --nologo
 
       - name: Test
-        run: dotnet test tests/Caerllion.Light.Tests/Caerllion.Light.Tests.csproj --configuration Release --no-build --nologo
+        run: dotnet test tests/Llyr.Light.Tests/Llyr.Light.Tests.csproj --configuration Release --no-build --nologo
 
       - name: Pack
-        run: dotnet pack src/Caerllion.Light/Caerllion.Light.csproj --configuration Release --no-build --nologo --output artifacts
+        run: dotnet pack src/Llyr.Light/Llyr.Light.csproj --configuration Release --no-build --nologo --output artifacts
 
       - uses: actions/upload-artifact@v7
         with:

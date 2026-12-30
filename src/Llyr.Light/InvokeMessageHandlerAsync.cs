@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 internal sealed class InvokeMessageHandlerAsync<TRequest, TReply> : IMessageHandler
 {

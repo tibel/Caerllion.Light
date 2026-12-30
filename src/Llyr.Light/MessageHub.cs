@@ -4,7 +4,7 @@ using System.Threading;
 using System.Threading.Channels;
 using System.Threading.Tasks;
 
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 /// <summary>
 /// Provides in-process publish-subscribe and request-reply message handling.

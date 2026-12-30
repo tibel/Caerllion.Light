@@ -1,6 +1,6 @@
 using System.Threading.Tasks;
 
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 internal interface IMessageHandler
 {

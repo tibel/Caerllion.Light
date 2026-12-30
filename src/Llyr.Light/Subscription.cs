@@ -1,6 +1,6 @@
 using System;
 
-namespace Caerllion.Light;
+namespace Llyr.Light;
 
 /// <summary>Lifetime handle for a message hub subscription.</summary>
 public readonly struct Subscription : IDisposable
